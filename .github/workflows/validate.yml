@@ -8,16 +8,13 @@
 
         steps:
         - name: get-repo-code
-          uses: actions/checkout@v5
+          uses: actions/checkout@v4
 
         - name: validate html file
           run:  test -f index.html        
 
 
-        # - name: validate js file
-        #   run:  test -f script.js      
-
         - name: validate js file
-          run: test -f path/to/your-file.js
+          run:  test -f script.js      
 
 
