@@ -11,6 +11,7 @@
         - name: validate html file
           run:  test -f index.html        
 
+
         - name: validate js file
           run:  test -f script.js     
 
