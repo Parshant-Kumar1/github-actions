@@ -1,9 +1,11 @@
 name: Jobs Test
 on: 
-  workflow_run:
-    workflows: [First Workflow]
-    types:
-      - completed
+  workflow_dispatch: null 
+             
+  # workflow_run:
+  #   workflows: ["First Workflow"]
+  #   types:
+  #     - completed
 
 jobs:
   validate-html:
