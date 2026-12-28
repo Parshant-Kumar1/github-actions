@@ -8,6 +8,7 @@ jobs:
        run: echo "Hello this is a true workflow in Github Action"
    -   name: Bye Github Action
        run: echo "Bye Github  Action"
-      
+   -   name: fail job intentionally
+       run: exit 1   
  
  
